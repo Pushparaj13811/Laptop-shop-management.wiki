@@ -34,7 +34,7 @@ The inventory is stored in a PDF file called `inventory.pdf`. This file must be 
 
 To run the program, open a terminal or command prompt, navigate to the directory where the code is saved and run the following command:
 ```bash
-python laptop_shop_management.py
+python Laptop_shope_management_system.py
 ```
 This will launch the program and display the menu options. Follow the on-screen prompts to manage the laptop inventory.
 ### Limitations
