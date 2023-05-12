@@ -27,7 +27,7 @@ The program is structured into several functions that handle specific tasks:
 5. `sell_laptop(laptops)`: This function handles the selling of laptops.
 
 6. `purchase_laptop(laptops)`: This function handles the purchasing of laptops.
-###Usage
+### Usage
 To use the program, download the code and install the dependencies listed above.
 
 The inventory is stored in a PDF file called `inventory.pdf`. This file must be present in the same directory as the code.
@@ -37,12 +37,12 @@ To run the program, open a terminal or command prompt, navigate to the directory
 python laptop_shop_management.py
 ```
 This will launch the program and display the menu options. Follow the on-screen prompts to manage the laptop inventory.
-###Limitations
+### Limitations
 The program has a few limitations that could be improved in future versions:
 1. The program assumes that the inventory is stored in a PDF file. This limits the portability of the program and could be improved by allowing the user to specify the file format.
 
 2. The program does not handle errors that may occur during file I/O operations. This could be improved by implementing error handling to provide more meaningful feedback to the user.
 
 3. The program does not handle cases where two users try to access the inventory file simultaneously. This could result in data corruption or loss and could be improved by implementing a locking mechanism to prevent concurrent access to the file.
-###Conclusion
+### Conclusion
 The `Laptop Shop Management System` is a simple program designed to manage laptop inventory, sell and purchase laptops. Although it has a few limitations, it serves as a good starting point for developing more sophisticated inventory management systems.
